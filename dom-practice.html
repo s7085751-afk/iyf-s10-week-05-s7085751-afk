@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Practice</title>
+    <style>
+        .highlight { background-color: yellow; }
+        .container { padding: 20px; border: 1px solid #ccc; }
+        /* Standard light mode is default */
+body {
+    transition: background-color 0.5s, color 0.5s; /* Makes the transition smooth! */
+}
+
+/* When the body has this class, these styles apply */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+/* Optional: Make cards or containers look good in dark mode too */
+body.dark-mode section, 
+body.dark-mode .container {
+    background-color: #2d2d2d;
+    border-color: #444;
+}
+    </style>
+   
+</head>
+<body>
+    <header id="main-header">
+        <h1>DOM Practice</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#" class="nav-link">Home</a></li>
+                <li><a href="#" class="nav-link">About</a></li>
+                <li><a href="#" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <article>
+            <h2 class="title">Article Title</h2>
+            <p class="content">This is the first paragraph.</p>
+            <p class="content">This is the second paragraph.</p>
+        </article>
+
+        <section>
+            <h2>Form Section</h2>
+            <form id="contact-form">
+                <input type="text" id="name" name="name" placeholder="Name">
+                <input type="email" id="email" name="email" placeholder="Email">
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026</p>
+    </footer>
+<div id="grandparent">
+    Grandparent
+    <div id="parent">
+        Parent
+        <div id="child">
+            Child
+        </div>
+    </div>
+</div>
+<div class="todo-section">
+    <h2>To-Do List</h2>
+    <input type="text" id="todo-input" placeholder="Enter a new task...">
+    <button id="add-task-btn">Add Task</button> 
+    
+    <ul id="task-list">
+        </ul>
+
+</div>
+<ul id="task-list">
+    <li class="task">
+        <input type="checkbox" class="task-checkbox">
+        <span class="task-text">Task 1</span>
+        <span class="delete-btn">×</span>
+    </li>
+    <li class="task">
+        <input type="checkbox" class="task-checkbox">
+        <span class="task-text">Task 2</span>
+        <span class="delete-btn">×</span>
+    </li>
+    <li class="task">
+        <input type="checkbox" class="task-checkbox">
+        <span class="task-text">Task 3</span>
+        <span class="delete-btn">×</span>
+    </li>
+</ul>
+    <section>
+    <h2>Day 1: Color Changer</h2>
+    <button id="change-color-btn">Change Heading Colors</button>
+</section>
+
+<hr> <section>
+    <h2>Day 2: Paragraph Creator</h2>
+    <button id="add-para-btn">Add Numbered Paragraph</button>
+    <div id="para-container"></div>
+</section>
+
+<hr>
+
+<section>
+    <h2>Day 3: Image Remover</h2>
+    <button id="toggle-img-btn">Remove All Images</button>
+    
+    <div class="image-test-area">
+        <img src="https://picsum.photos/200/200" alt="Random 1">
+        <img src="https://picsum.photos/200/201" alt="Random 2">
+    </div>
+</section>
+<section>
+    <h2>Day 4: Content Copier</h2>
+    
+    <div id="source-element" style="border: 1px solid black; padding: 10px; margin-bottom: 10px;">
+        This is the secret message that will be copied!
+    </div>
+    
+    <button id="copy-btn">Copy Content</button>
+    
+    <div id="target-element" style="border: 1px dashed gray; padding: 10px; margin-top: 10px; min-height: 20px;">
+        (Target area - currently empty)
+    </div>
+</section>
+<button id="theme-toggle">Switch to Dark Mode</button>
+    <script src="dom.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My To-Do List</h1>
+        <p class="subtitle">Built with DOM manipulation & event listeners</p>
+
+        <div class="stats">
+            <span>TOTAL: <span id="total-count">0</span></span>
+            <span>ACTIVE: <span id="active-count">0</span></span>
+            <span>COMPLETED: <span id="completed-count">0</span></span>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="Add a new task...">
+            <button id="add-btn">Add Task</button>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" onclick="setFilter('all', this)">ALL</button>
+            <button class="filter-btn" onclick="setFilter('active', this)">ACTIVE</button>
+            <button class="filter-btn" onclick="setFilter('completed', this)">COMPLETED</button>
+        </div>
+
+        <ul id="todo-list"></ul>
+
+        <button class="clear-btn" onclick="clearCompleted()">Clear Completed</button>
+    </div>
+
+    <script src="app.js"></script>
+       
+</body>
+</html>
